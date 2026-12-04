@@ -15,12 +15,12 @@
     "ci:local": "scripts/check-all.sh --server --chrome --core --app --release"
   },
   "devDependencies": {
-    "lefthook": "2.2.2",
-    "lint-staged": "17.6.0",
-    "oxfmt": "0.75.0",
-    "oxlint": "1.90.0",
+    "lefthook": "2.2.4",
+    "lint-staged": "17.6.2",
+    "oxfmt": "0.80.0",
+    "oxlint": "1.95.0",
     "picomatch": "4.0.7",
-    "turbo": "^2.11.10",
+    "turbo": "^2.11.13",
     "typescript": "7.0.2"
   },
   "engines": {
